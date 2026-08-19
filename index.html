@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calorie Tracker</title>
+    <!-- Modern typography -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Calorie Tracker</h1>
+            <div class="total-calories-card">
+                <h2>Total Calories</h2>
+                <div class="calories-amount"><span id="total-calories">0</span> kcal</div>
+            </div>
+        </header>
+
+        <main>
+            <section class="add-item-section">
+                <h3>Add Food Item</h3>
+                <form id="add-item-form">
+                    <div class="form-group">
+                        <label for="item-name">Food Name</label>
+                        <input type="text" id="item-name" placeholder="e.g., Apple" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="item-calories">Calories</label>
+                        <input type="number" id="item-calories" placeholder="e.g., 95" required min="1">
+                    </div>
+                    <button type="submit" class="btn-primary">Add Item</button>
+                </form>
+            </section>
+
+            <section class="items-list-section">
+                <h3>Today's Log</h3>
+                <ul id="items-list" class="items-list">
+                    <!-- Items will be injected here via JS -->
+                </ul>
+            </section>
+        </main>
+    </div>
+    <script src="app.js"></script>
+</body>
+</html>
